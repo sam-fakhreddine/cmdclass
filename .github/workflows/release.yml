@@ -21,7 +21,7 @@ jobs:
         with:
           # The proof needs a current runtime: it relies on the permission model covering sockets and on
           # the spec reporter for piped test output. The minimum supported runtime stays in package.json.
-          node-version: "26.13.1"
+          node-version: "26.15.1"
 
       - name: Verify release tag
         id: package
